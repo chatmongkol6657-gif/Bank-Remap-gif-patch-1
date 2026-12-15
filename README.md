@@ -1,1 +1,0 @@
-# Bank-Remap-gif-patch-1
